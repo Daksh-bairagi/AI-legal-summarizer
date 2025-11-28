@@ -1,0 +1,35 @@
+# Flask and web framework dependencies
+Flask==2.3.3
+Flask-CORS==4.0.0
+Werkzeug==2.3.7
+
+# Database dependencies
+SQLAlchemy==2.0.21
+psycopg2-binary==2.9.7  # For PostgreSQL (optional, can use SQLite for development)
+
+# Document processing
+PyPDF2==3.0.1
+python-docx==0.8.11
+
+# Machine learning and data processing
+numpy==1.24.3
+scikit-learn==1.3.0
+pandas==2.0.3
+
+# Google Cloud dependencies (optional - for production)
+google-cloud-storage==2.10.0
+google-cloud-vision==3.4.4
+google-cloud-dlp==3.12.3
+google-cloud-aiplatform==1.34.0
+google-cloud-secret-manager==2.16.4
+
+# Vertex AI dependencies (optional - for production)
+google-cloud-aiplatform==1.34.0
+
+# Async support
+asyncio==3.4.3
+
+# Utilities
+python-dotenv==1.0.0
+gunicorn==21.2.0  # For production deployment
+requests==2.31.0
